@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sayaç</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "surface": "#fcf9ef",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#ffdad7",
+                        "outline-variant": "#d8c3ad",
+                        "on-tertiary-fixed-variant": "#930013",
+                        "tertiary": "#b91a24",
+                        "surface-bright": "#fcf9ef",
+                        "surface-tint": "#855300",
+                        "on-error": "#ffffff",
+                        "outline": "#867461",
+                        "on-background": "#1c1c16",
+                        "on-secondary-fixed-variant": "#005236",
+                        "primary-fixed": "#ffddb8",
+                        "inverse-surface": "#31312a",
+                        "surface-container-highest": "#e5e2d9",
+                        "surface-dim": "#dddad0",
+                        "tertiary-fixed-dim": "#ffb3ad",
+                        "secondary-fixed-dim": "#4edea3",
+                        "primary-fixed-dim": "#ffb95f",
+                        "background": "#fcf9ef",
+                        "tertiary-container": "#ff938c",
+                        "surface-container": "#f1eee4",
+                        "surface-container-high": "#ebe8de",
+                        "error-container": "#ffdad6",
+                        "secondary": "#006c49",
+                        "on-primary-fixed-variant": "#653e00",
+                        "surface-variant": "#e5e2d9",
+                        "primary-container": "#f59e0b",
+                        "on-tertiary-fixed": "#410004",
+                        "on-surface-variant": "#534434",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#613b00",
+                        "on-secondary-fixed": "#002113",
+                        "secondary-container": "#6cf8bb",
+                        "inverse-primary": "#ffb95f",
+                        "secondary-fixed": "#6ffbbe",
+                        "error": "#ba1a1a",
+                        "on-tertiary-container": "#8d0012",
+                        "inverse-on-surface": "#f4f1e7",
+                        "on-error-container": "#93000a",
+                        "primary": "#855300",
+                        "on-surface": "#1c1c16",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed": "#2a1700",
+                        "on-secondary-container": "#00714d",
+                        "surface-container-low": "#f7f4e9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans", "sans-serif"],
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Plus Jakarta Sans", "sans-serif"],
+                        "label": ["Plus Jakarta Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface min-h-screen flex flex-col font-body antialiased">
+<!-- TopAppBar from JSON -->
+<header class="fixed top-0 w-full z-50 bg-[#FCF9EF]/80 dark:bg-zinc-900/80 backdrop-blur-3xl shadow-[0_4px_24px_rgba(31,41,55,0.08)]">
+<div class="flex justify-between items-center h-16 px-6 max-w-full mx-auto">
+<div class="text-2xl font-extrabold tracking-tight text-[#1C1C16] dark:text-zinc-100 font-['Plus_Jakarta_Sans'] antialiased">Sayaç</div>
+<div class="flex gap-4">
+<button aria-label="history" class="text-[#855300] dark:text-amber-500 hover:bg-[#F59E0B]/10 transition-colors duration-300 active:scale-95 transition-transform p-2 rounded-full">
+<span aria-hidden="true" class="material-symbols-outlined">history</span>
+</button>
+<button aria-label="settings" class="text-[#855300] dark:text-amber-500 hover:bg-[#F59E0B]/10 transition-colors duration-300 active:scale-95 transition-transform p-2 rounded-full">
+<span aria-hidden="true" class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow flex items-center justify-center px-4 pt-24 pb-28">
+<!-- Center Container -->
+<div class="w-full max-w-[400px] flex flex-col items-center">
+<!-- Counter Display Area -->
+<div class="w-full flex flex-col items-center justify-center py-16 mb-8 relative">
+<span class="text-on-surface-variant text-[12px] font-medium tracking-widest uppercase mb-4">Mevcut Değer</span>
+<div class="text-[96px] font-[800] leading-none text-on-surface tracking-tighter">
+                    42
+                </div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full flex flex-col gap-4">
+<!-- Primary Increment Button -->
+<button class="w-full bg-primary-container text-on-primary-container h-16 rounded-lg flex items-center justify-center gap-2 text-lg font-bold shadow-sm hover:opacity-90 transition-opacity active:scale-[0.98]">
+<span aria-hidden="true" class="material-symbols-outlined font-bold text-2xl">add</span>
+                    Arttır
+                </button>
+<div class="flex gap-4 w-full">
+<!-- Secondary Decrement Button -->
+<button class="flex-1 bg-surface-container-highest text-on-surface h-14 rounded-lg flex items-center justify-center gap-2 font-semibold hover:bg-surface-variant transition-colors active:scale-[0.98]">
+<span aria-hidden="true" class="material-symbols-outlined">remove</span>
+                        Azalt
+                    </button>
+<!-- Reset Button -->
+<button class="flex-1 bg-tertiary-container text-tertiary h-14 rounded-lg flex items-center justify-center gap-2 font-semibold hover:opacity-90 transition-opacity active:scale-[0.98]">
+<span aria-hidden="true" class="material-symbols-outlined">refresh</span>
+                        Sıfırla
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar from JSON -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[32px] bg-[#FCF9EF]/80 dark:bg-zinc-900/80 backdrop-blur-3xl shadow-[0_-4px_24px_rgba(31,41,55,0.08)] hidden md:hidden">
+<div class="fixed bottom-0 w-full flex justify-around items-center h-20 pb-safe px-4">
+<!-- Ana Sayfa (Active) -->
+<button aria-label="Ana Sayfa" class="flex flex-col items-center justify-center bg-[#F59E0B] text-white rounded-2xl px-6 py-2 active:scale-90">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[12px] font-medium">Ana Sayfa</span>
+</button>
+<!-- İstatistik (Inactive) -->
+<button aria-label="İstatistik" class="flex flex-col items-center justify-center text-[#1C1C16]/60 px-6 py-2 hover:bg-[#F59E0B]/5 transition-all duration-200 active:scale-90">
+<span class="material-symbols-outlined mb-1">bar_chart</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[12px] font-medium">İstatistik</span>
+</button>
+<!-- Ayarlar (Inactive) -->
+<button aria-label="Ayarlar" class="flex flex-col items-center justify-center text-[#1C1C16]/60 px-6 py-2 hover:bg-[#F59E0B]/5 transition-all duration-200 active:scale-90">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[12px] font-medium">Ayarlar</span>
+</button>
+</div>
+</nav>
+<!-- Mobile BottomNav override for visibility based on prompt context (Top-level destination) -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-[32px] bg-[#FCF9EF]/80 backdrop-blur-3xl shadow-[0_-4px_24px_rgba(31,41,55,0.08)] md:hidden block">
+<div class="flex justify-around items-center h-20 px-4 pb-2">
+<!-- Ana Sayfa (Active) -->
+<button aria-label="Ana Sayfa" class="flex flex-col items-center justify-center bg-[#F59E0B] text-white rounded-2xl px-6 py-2 active:scale-90">
+<span class="material-symbols-outlined mb-1 text-[24px]" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[12px] font-medium leading-none">Ana Sayfa</span>
+</button>
+<!-- İstatistik (Inactive) -->
+<button aria-label="İstatistik" class="flex flex-col items-center justify-center text-[#1C1C16]/60 px-6 py-2 hover:bg-[#F59E0B]/5 transition-all duration-200 active:scale-90">
+<span class="material-symbols-outlined mb-1 text-[24px]">bar_chart</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[12px] font-medium leading-none">İstatistik</span>
+</button>
+<!-- Ayarlar (Inactive) -->
+<button aria-label="Ayarlar" class="flex flex-col items-center justify-center text-[#1C1C16]/60 px-6 py-2 hover:bg-[#F59E0B]/5 transition-all duration-200 active:scale-90">
+<span class="material-symbols-outlined mb-1 text-[24px]">settings</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[12px] font-medium leading-none">Ayarlar</span>
+</button>
+</div>
+</nav>
+</body></html>
