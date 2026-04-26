@@ -1,0 +1,444 @@
+[
+  {
+    "screenId": "9a705d58e3d84648b8704de15f0df124",
+    "screenTitle": "Sıfırla Onay Modalı",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "add",
+        "line": 105
+      },
+      {
+        "type": "button",
+        "label": "Sıfırla",
+        "line": 128
+      },
+      {
+        "type": "button",
+        "label": "İptal",
+        "line": 131
+      },
+      {
+        "type": "button",
+        "label": "[icon: history]",
+        "line": 98
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 99
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 106
+      },
+      {
+        "type": "button",
+        "label": "[icon: warning]",
+        "line": 119
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "add",
+        "line": 105
+      },
+      {
+        "type": "button",
+        "label": "Sıfırla",
+        "line": 128
+      },
+      {
+        "type": "button",
+        "label": "İptal",
+        "line": 131
+      },
+      {
+        "type": "button",
+        "label": "[icon: history]",
+        "line": 98
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 99
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 106
+      },
+      {
+        "type": "button",
+        "label": "[icon: warning]",
+        "line": 119
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 7,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "79b537500ab9465e85e2175ddf2ded4d",
+    "screenTitle": "Ana Sayfa (Sayaç Ekranı)",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "button",
+        "label": "history",
+        "line": 91
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 94
+      },
+      {
+        "type": "button",
+        "label": "add\n                    Arttır",
+        "line": 114
+      },
+      {
+        "type": "button",
+        "label": "remove\n                        Azalt",
+        "line": 120
+      },
+      {
+        "type": "button",
+        "label": "refresh\n                        Sıfırla",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "home\nAna Sayfa",
+        "line": 137
+      },
+      {
+        "type": "button",
+        "label": "bar_chart\nİstatistik",
+        "line": 142
+      },
+      {
+        "type": "button",
+        "label": "settings\nAyarlar",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "home\nAna Sayfa",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "bar_chart\nİstatistik",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "settings\nAyarlar",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "[icon: home]",
+        "line": 138
+      },
+      {
+        "type": "button",
+        "label": "[icon: bar_chart]",
+        "line": 143
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 148
+      },
+      {
+        "type": "button",
+        "label": "[icon: home]",
+        "line": 158
+      },
+      {
+        "type": "button",
+        "label": "[icon: bar_chart]",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 168
+      }
+    ],
+    "navigation": [],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "history",
+        "line": 91
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 94
+      },
+      {
+        "type": "button",
+        "label": "add\n                    Arttır",
+        "line": 114
+      },
+      {
+        "type": "button",
+        "label": "remove\n                        Azalt",
+        "line": 120
+      },
+      {
+        "type": "button",
+        "label": "refresh\n                        Sıfırla",
+        "line": 125
+      },
+      {
+        "type": "button",
+        "label": "home\nAna Sayfa",
+        "line": 137
+      },
+      {
+        "type": "button",
+        "label": "bar_chart\nİstatistik",
+        "line": 142
+      },
+      {
+        "type": "button",
+        "label": "settings\nAyarlar",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "home\nAna Sayfa",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "bar_chart\nİstatistik",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "settings\nAyarlar",
+        "line": 167
+      },
+      {
+        "type": "button",
+        "label": "[icon: home]",
+        "line": 138
+      },
+      {
+        "type": "button",
+        "label": "[icon: bar_chart]",
+        "line": 143
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 148
+      },
+      {
+        "type": "button",
+        "label": "[icon: home]",
+        "line": 158
+      },
+      {
+        "type": "button",
+        "label": "[icon: bar_chart]",
+        "line": 163
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 168
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 17,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  },
+  {
+    "screenId": "e58279e063e24b77a84c804c5a96ce0a",
+    "screenTitle": "Hata Toast Mesajı",
+    "deviceType": "DESKTOP",
+    "elements": [
+      {
+        "type": "link",
+        "label": "home\nAna Sayfa",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "link",
+        "label": "bar_chart\nİstatistik",
+        "href": "#",
+        "line": 161
+      },
+      {
+        "type": "link",
+        "label": "settings\nAyarlar",
+        "href": "#",
+        "line": 166
+      },
+      {
+        "type": "button",
+        "label": "history",
+        "line": 106
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 109
+      },
+      {
+        "type": "button",
+        "label": "add\nArtır",
+        "line": 141
+      },
+      {
+        "type": "button",
+        "label": "refresh\nSıfırla",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "[icon: history]",
+        "line": 107
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 110
+      },
+      {
+        "type": "button",
+        "label": "[icon: error]",
+        "line": 118
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 142
+      },
+      {
+        "type": "button",
+        "label": "[icon: refresh]",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "[icon: home]",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "[icon: bar_chart]",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 167
+      }
+    ],
+    "navigation": [
+      {
+        "type": "link",
+        "label": "home\nAna Sayfa",
+        "href": "#",
+        "line": 156
+      },
+      {
+        "type": "link",
+        "label": "bar_chart\nİstatistik",
+        "href": "#",
+        "line": 161
+      },
+      {
+        "type": "link",
+        "label": "settings\nAyarlar",
+        "href": "#",
+        "line": 166
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "label": "history",
+        "line": 106
+      },
+      {
+        "type": "button",
+        "label": "settings",
+        "line": 109
+      },
+      {
+        "type": "button",
+        "label": "add\nArtır",
+        "line": 141
+      },
+      {
+        "type": "button",
+        "label": "refresh\nSıfırla",
+        "line": 146
+      },
+      {
+        "type": "button",
+        "label": "[icon: history]",
+        "line": 107
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 110
+      },
+      {
+        "type": "button",
+        "label": "[icon: error]",
+        "line": 118
+      },
+      {
+        "type": "button",
+        "label": "[icon: add]",
+        "line": 142
+      },
+      {
+        "type": "button",
+        "label": "[icon: refresh]",
+        "line": 147
+      },
+      {
+        "type": "button",
+        "label": "[icon: home]",
+        "line": 157
+      },
+      {
+        "type": "button",
+        "label": "[icon: bar_chart]",
+        "line": 162
+      },
+      {
+        "type": "button",
+        "label": "[icon: settings]",
+        "line": 167
+      }
+    ],
+    "inputs": [],
+    "hardcodedData": [],
+    "totalInteractive": 15,
+    "requiresRouter": false,
+    "requiresDragDrop": false
+  }
+]
