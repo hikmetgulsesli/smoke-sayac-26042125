@@ -1,0 +1,29 @@
+[
+  {
+    "screenId": "9a705d58e3d84648b8704de15f0df124",
+    "title": "Sıfırla Onay Modalı",
+    "componentName": "SifirlaOnayModali",
+    "file": "src/screens/SifirlaOnayModali.tsx",
+    "buttons": 3,
+    "inputs": 0,
+    "links": 0
+  },
+  {
+    "screenId": "79b537500ab9465e85e2175ddf2ded4d",
+    "title": "Ana Sayfa (Sayaç Ekranı)",
+    "componentName": "AnaSayfaSayacEkrani",
+    "file": "src/screens/AnaSayfaSayacEkrani.tsx",
+    "buttons": 11,
+    "inputs": 0,
+    "links": 0
+  },
+  {
+    "screenId": "e58279e063e24b77a84c804c5a96ce0a",
+    "title": "Hata Toast Mesajı",
+    "componentName": "HataToastMesaji",
+    "file": "src/screens/HataToastMesaji.tsx",
+    "buttons": 4,
+    "inputs": 0,
+    "links": 3
+  }
+]
